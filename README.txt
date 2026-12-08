@@ -1,0 +1,1 @@
+Subí index.html a la raíz del repositorio. Activá GitHub Pages: Settings > Pages > Deploy from a branch > main > /(root). Insertá la URL publicada en un iframe de Moodle, ancho 100%, altura sugerida 950 px. Las imágenes están incorporadas. No se registran notas en Moodle. Las reflexiones se guardan solo durante la sesión.
